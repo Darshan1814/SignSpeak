@@ -1,0 +1,7 @@
+Whenever it will show error or issue , what to do ???
+
+first create virualenv 
+
+python vesion 3.10.5
+
+pip install PyEnchant 
